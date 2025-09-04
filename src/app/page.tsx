@@ -169,7 +169,7 @@ export default function Home() {
   }, [history]);
 
   const addHistory = useCallback((content: React.ReactNode) => {
-    setHistory((prev) => [...prev, { id: `${Date.now()}-${prev.length}`, content }]);
+    setHistory((prev) => [...prev, { id: `${prev.length}`, content }]);
   }, []);
 
   const handleCommand = useCallback(async (command: string) => {
@@ -238,9 +238,9 @@ export default function Home() {
   }
 
   return (
-    <div className="w-full h-screen p-2 md:p-4" onClick={() => inputRef.current?.focus()}>
+    <div className="w-full h-screen p-2 md:p-4 font-mono" onClick={() => inputRef.current?.focus()}>
       {matrixMode && <MatrixRain />}
-      <div ref={terminalRef} className="w-full h-full overflow-y-auto font-mono text-sm md:text-base">
+      <div ref={terminalRef} className="w-full h-full overflow-y-auto text-sm md:text-base">
         {history.map((item) => (
           <div key={item.id} className="mb-2">{item.content}</div>
         ))}

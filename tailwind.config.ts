@@ -10,7 +10,7 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['"Source Code Pro"', 'monospace'],
+        sans: ['var(--font-sans)', 'system-ui', 'sans-serif'],
         mono: ['"Source Code Pro"', 'monospace'],
       },
       colors: {
