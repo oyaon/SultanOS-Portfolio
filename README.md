@@ -1,5 +1,5 @@
-# Firebase Studio
+# SultanOS Portfolio
 
-This is a NextJS starter in Firebase Studio.
+This is a Next.js portfolio application built to resemble a terminal interface.
 
-To get started, take a look at src/app/page.tsx.
+The live project and source code can be found at: [https://github.com/oyaon/SultanOS-Portfolio](https://github.com/oyaon/SultanOS-Portfolio)
