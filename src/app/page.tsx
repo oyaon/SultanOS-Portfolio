@@ -6,7 +6,7 @@ import { useToast } from "@/hooks/use-toast";
 import { MatrixRain } from "@/components/matrix-rain";
 
 type HistoryItem = {
-  id: number;
+  id: string;
   content: React.ReactNode;
 };
 
@@ -169,7 +169,7 @@ export default function Home() {
   }, [history]);
 
   const addHistory = useCallback((content: React.ReactNode) => {
-    setHistory((prev) => [...prev, { id: Date.now() + Math.random(), content }]);
+    setHistory((prev) => [...prev, { id: `${Date.now()}-${prev.length}`, content }]);
   }, []);
 
   const handleCommand = useCallback(async (command: string) => {
